@@ -14,7 +14,7 @@ body {
     width: 100%;
     overflow-x: hidden;
     position: relative;
-    background-image: url('img/png_bg_global.png');
+    background-image: url('../img/png_bg_global.png');
     background-size: 100% auto;
     background-position: center top;
     background-repeat: no-repeat;
@@ -869,11 +869,11 @@ body::before {
 
 /* Фоновые изображения отдельных страниц */
 .paper-box--error {
-    background-image: url('img/error.png') !important;
+    background-image: url('../img/error.png') !important;
 }
 
 .paper-box--success {
-    background-image: url('img/success.png') !important;
+    background-image: url('../img/success.png') !important;
 }
 
 /* Расположение текста и кнопок поверх фонового изображения */

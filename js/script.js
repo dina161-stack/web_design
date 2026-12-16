@@ -40,19 +40,19 @@ document.addEventListener("DOMContentLoaded", function () {
         const media = slider.querySelector('.who__media');
         if (!media) return;
 
-        const images = Array.from(media.querySelectorAll('.media-image'));
+        const img = Array.from(media.querySelectorAll('.media-image'));
         const prev = slider.querySelector('[data-prev]');
         const next = slider.querySelector('[data-next]');
 
-        if (!images.length || !prev || !next) return;
+        if (!img.length || !prev || !next) return;
 
-        let index = Math.max(0, images.findIndex(img => img.classList.contains('active')));
-        images.forEach((img, i) => img.classList.toggle('active', i === index));
+        let index = Math.max(0, img.findIndex(img => img.classList.contains('active')));
+        img.forEach((img, i) => img.classList.toggle('active', i === index));
 
         const show = direction => {
-            images[index].classList.remove('active');
-            index = (index + direction + images.length) % images.length;
-            images[index].classList.add('active');
+            img[index].classList.remove('active');
+            index = (index + direction + img.length) % img.length;
+            img[index].classList.add('active');
         };
 
         prev.addEventListener('click', () => show(-1));

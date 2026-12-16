@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMAKE — инженерный марафон</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА: логотип и основная навигация -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="logo">IMAKE</a>
+            <nav class="nav">
+                <a href="desants.html">Десанты</a> 
+                <a href="#etaps">Этапы</a>
+                <a href="#inspiration">Вдохновение</a>
+                <a href="#graduates">Выпускники</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- ГЛАВНЫЙ ЭКРАН: заголовок, коллаж и переход к десантам -->
+        <section class="hero fade-in">
+            <h1 class="hero__title">ИЗОБРЕТАТЬ — ЭТО ПРОСТО!</h1>
+            <div class="hero__collage">
+                <img src="images/png_bg1.png" alt="" class="bg-layer bg-layer-1">
+                <img src="images/png_bg2.png" alt="" class="bg-layer bg-layer-2">
+                <img src="images/png_bg3.png" alt="" class="bg-layer bg-layer-3">
+                <img src="images/png1.png" alt="" class="collage-item item-1">
+                <img src="images/png2.png" alt="" class="collage-item item-2">
+                <img src="images/png3.png" alt="" class="collage-item item-3">
+                <img src="images/png4.png" alt="" class="collage-item item-4">
+                <img src="images/png5.png" alt="" class="collage-item item-5">
+                <img src="images/png6.png" alt="" class="collage-item item-6">
+                <img src="images/png7.png" alt="" class="collage-item item-7">
+                <img src="images/png8.png" alt="" class="collage-item item-8">
+                <img src="images/png9.png" alt="" class="collage-item item-9">
+                <img src="images/png10.png" alt="" class="collage-item item-10">
+            </div>
+            <div class="hero__btn-wrapper">
+                <a href="desants.html" class="btn btn--primary">ПРИСОЕДИНЯЙСЯ!</a>
+            </div>
+        </section>
+
+        <!-- О ПРОЕКТЕ: краткая информация о марафоне -->
+        <section class="about fade-in">
+            <div class="container about__inner">
+                <div class="about__content">
+                    <h2>О проекте</h2>
+                    <p class="subtitle">IMAKE — это инженерный марафон для школьников 10–17 лет.</p>
+                    <div class="text-block">
+                        <p>Проект создан компанией «Норникель», чтобы помочь детям поверить в себя и попробовать себя в роли изобретателя. Здесь не нужно быть гением или отличником — достаточно просто захотеть.</p>
+                        <p>Марафон проходит в несколько этапов: от первого знакомства на десантах в школах до создания прототипов и 3D-моделей в научных лагерях Сколтеха и «Океана». Лучшие проекты представляют Россию на международных выставках изобретений.</p>
+                        <p><strong>Изобретать — это просто. Главное — начать.</strong></p>
+                    </div>
+                </div>
+                <div class="about__media-wrapper">
+                    <div class="about__media">
+                        <img src="images/about.jpg" alt="Команда IMAKE" class="media-image">
+                    </div>
+                    <img src="images/png_decor_about.png" alt="Декор" class="about__decor">
+                    <img src="images/png_under_about.png" alt="Декор снизу" class="about__under">
+                </div>
+            </div>
+        </section>
+
+        <!-- КТО МЫ: информация об организаторах и фотокарусель -->
+        <section class="who fade-in">
+            <div class="container who__inner">
+                <div class="who__content">
+                    <h2>Кто мы?</h2>
+                    <p class="subtitle">IMAKE — это семья, которая растёт вместе с каждым участником</p>
+                    <div class="text-block">
+                        <p><strong>Организаторы</strong><br>Проект реализуется компанией «Норникель» в рамках благотворительной программы «Люди территории».</p>
+                        <p>С 2018 года марафон объединил тысячи школьников из&nbsp;городов присутствия Норникеля.</p>
+                    </div>
+                </div>
+                <div class="media-wrapper" data-slider="who">
+                    <button class="arrow" type="button" data-prev aria-label="Предыдущее фото">
+                        <svg width="45" height="24" viewBox="0 0 45 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M45 12H2M2 12L12 2M2 12L12 22" stroke="#222222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="who__media">
+                        <img src="images/who1.jpg" alt="Наставники IMAKE" class="media-image active">
+                        <img src="images/who2.jpg" alt="Участники IMAKE" class="media-image">
+                        <img src="images/who3.jpg" alt="Команда IMAKE" class="media-image">
+                    </div>
+                    <button class="arrow" type="button" data-next aria-label="Следующее фото">
+                        <svg width="45" height="24" viewBox="0 0 45 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 12H43M43 12L33 2M43 12L33 22" stroke="#222222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПАРТНЁРЫ: описание организаций и ссылки на их сайты -->
+        <section class="partners fade-in">
+            <div class="container partners__inner">
+                <div class="partners__content">
+                    <h2>Наши партнёры:</h2>
+                    <div class="text-block">
+                        <p>Компания «Норникель» — генеральный партнёр и&nbsp;организатор марафона. Проект реализуется в рамках благотворительной программы «Люди территории».</p>
+                        <p>Сколтех — научный партнёр. Эксперты Сколтеха помогают участникам дорабатывать проекты и проводят предзащиту в ФабЛабе.</p>
+                        <p>«Городисский и Партнёры» — партнёр по патентной поддержке. Представители фирмы входят в&nbsp;жюри финалов и помогают участникам с защитой интеллектуальной собственности.</p>
+                        <p>ВДЦ «Океан» — партнёр по образовательным сменам. На&nbsp;берегу Японского моря школьники осваивают 3D-моделирование&nbsp;и прототипирование.</p>
+                    </div>
+                </div>
+                <div class="partners__grid">
+                    <a class="partner-link" href="https://www.gorodissky.ru/" target="_blank" rel="noopener noreferrer">
+                        <img src="images/partner1.png" alt="Норникель" class="partner-icon">
+                    </a>
+                    <a class="partner-link" href="https://okean.org/" target="_blank" rel="noopener noreferrer">
+                        <img src="images/partner2.png" alt="Сколтех" class="partner-icon">
+                    </a>
+                    <a class="partner-link" href="https://sk.ru/education/" target="_blank" rel="noopener noreferrer">
+                        <img src="images/partner3.png" alt="Городисский и Партнёры" class="partner-icon">
+                    </a>
+                    <a class="partner-link" href="https://nornickel.ru/" target="_blank" rel="noopener noreferrer">
+                        <img src="images/partner4.png" alt="Океан" class="partner-icon">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- НАСТАВНИКИ: описание команды наставников и фотокарусель -->
+        <section class="mentors fade-in">
+            <div class="container mentors__inner">
+                <div class="mentors__content">
+                    <h2>Наставники</h2>
+                    <p class="subtitle">Наставники — это те, кто прошёл путь до конца и вернулся, чтобы пройти его снова — уже вместе с&nbsp;тобой.</p>
+                    <div class="text-block">
+                        <p>Наши наставники — это выпускники IMAKE прошлых лет.</p>
+                        <p>Они прошли весь путь — от участника до победителя —&nbsp;и&nbsp;теперь возвращаются, чтобы помочь новым мейкерам. Это студенты из разных сфер: инженерия, дизайн, программирование, наука. Они не просто делятся знаниями, а&nbsp;находят себя в наставничестве и растут вместе с проектом.</p>
+                    </div>
+                </div>
+                <div class="media-wrapper" data-slider="mentors">
+                    <button class="arrow" type="button" data-prev aria-label="Предыдущее фото">
+                        <svg width="45" height="24" viewBox="0 0 45 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M45 12H2M2 12L12 2M2 12L12 22" stroke="#222222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="who__media">
+                        <img src="images/mentors.jpg" alt="Наставники IMAKE" class="media-image active">
+                        <img src="images/mentors2.jpg" alt="Наставники IMAKE — фото 2" class="media-image">
+                        <img src="images/mentors3.jpg" alt="Наставники IMAKE — фото 3" class="media-image">
+                    </div>
+                    <button class="arrow" type="button" data-next aria-label="Следующее фото">
+                        <svg width="45" height="24" viewBox="0 0 45 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 12H43M43 12L33 2M43 12L33 22" stroke="#222222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ГЕОГРАФИЯ ПРОЕКТА: регионы проведения и карта -->
+        <section class="where fade-in">
+            <div class="container">
+                <h2 class="where__title">Где мы?</h2>
+                <div class="where__map-art" aria-hidden="true">
+                    <img src="images/where_map_art_bottom.png" alt="" class="where__map-art-main">
+                    <img src="images/where_map_art.png" alt="" class="where__map-art-bottom">
+                </div>
+                <div class="where__inner">
+                    <div class="where__content">
+                        <p class="subtitle">География IMAKE — это регионы, где работает «Норникель».</p>
+                        <div class="text-block">
+                            <p><strong>Забайкальский край</strong><br>Десанты и интенсивы проходят в Чите, а также в небольших городах и посёлках края — Краснокаменске, Борзе, Нерчинске и других.</p>
+                            <p><strong>Норильск и Таймыр</strong><br>Северная площадка проекта — здесь к марафону присоединяются школьники из Норильска и окрестных посёлков.</p>
+                            <p><strong>Мурманская область</strong><br>Кольский полуостров представлен Мончегорском, Никелем, Заполярным и другими городами, где живут и учатся будущие мейкеры.</p>
+                        </div>
+                    </div>
+                    <div class="where__media-wrap">
+                        <div class="where__media">
+                            <img src="images/map.png" alt="Карта регионов IMAKE" class="where__photo">
+                        </div>
+                        <img src="images/png_decor_about.png" alt="" class="where__decor" aria-hidden="true">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- МИССИЯ ПРОЕКТА: зачем существует IMAKE -->
+        <section class="why fade-in">
+            <div class="container">
+                <h2 class="why__title">Зачем мы?</h2>
+                <div class="text-block">
+                    <p>Мы верим, что каждый ребёнок рождается изобретателем.</p>
+                    <p>IMAKE существует, чтобы этот огонь не погас: мы даём школьникам инструменты, наставников и смелость попробовать — здесь и сейчас, а не когда-то потом.</p>
+                </div>
+            </div>
+            <div class="why__image-box">
+                <img src="images/bg_animate.png" alt="" class="why__floating-bg" aria-hidden="true">
+                <img src="images/png2.png" alt="" class="why__tape why__tape--left" aria-hidden="true">
+                <img src="images/png7.png" alt="" class="why__tape why__tape--right" aria-hidden="true">
+                <img src="images/why_left.jpg" alt="Участники IMAKE" class="why__photo why__photo--left">
+                <img src="images/why_center.jpg" alt="Команда IMAKE" class="why__photo why__photo--center">
+                <img src="images/why_right.jpg" alt="Школьники за работой" class="why__photo why__photo--right">
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ САЙТА: контакты и копирайт -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <p>Контакты: VK, Telegram: IMAKE | Изобретать — это просто</p>
+            <p>© IMAKE</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

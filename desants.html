@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Десанты — IMAKE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА: логотип и основная навигация -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="logo">IMAKE</a>
+            <nav class="nav">
+                <a href="desants.html">Десанты</a> 
+                <a href="#etaps">Этапы</a>
+                <a href="#inspiration">Вдохновение</a>
+                <a href="#graduates">Выпускники</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- СТРАНИЦА ДЕСАНТОВ: выбор региона и просмотр событий -->
+        <section class="desants-page container fade-in">
+            <h1 class="page-title">НАЙДИ СВОЙ ДЕСАНТ</h1>
+            
+            <div class="desants-layout">
+                <div class="desants-top-row">
+                    <!-- Фильтры регионов -->
+                    <div class="desants-sidebar">
+                        <p class="subtitle desants-subtitle">Выбери свой регион:</p>
+                        <div class="region-filters-box">
+                            <label class="filter-item">
+                                <span class="filter-text">Забайкальский край</span>
+                                <input type="radio" name="region" value="zabaykalsky" class="region-radio">
+                            </label>
+                            <label class="filter-item">
+                                <span class="filter-text">Мурманская область</span>
+                                <input type="radio" name="region" value="murmansk" class="region-radio">
+                            </label>
+                            <label class="filter-item">
+                                <span class="filter-text">Красноярский край</span>
+                                <input type="radio" name="region" value="krasnoyarsk" class="region-radio">
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Иллюстрированная карта регионов -->
+                    <div class="desants-map">
+                        <div class="map-container">
+                            <img src="images/where_map_art_bottom.png" alt="Карта десантов" class="map-img-base">
+                            <img src="images/where_map_art.png" alt="" class="map-img-overlay">
+                        </div>
+                    </div>
+                </div>
+                <!-- Карусель ближайших событий и переход к регистрации -->
+                <div class="events-section">
+                    <p class="subtitle desants-subtitle events-title">Ближайшие события:</p>
+                    <div class="events-carousel-wrapper">
+                        <button class="arrow arrow--square" id="prev-event" type="button" aria-label="Предыдущие события">
+                            <svg width="45" height="24" viewBox="0 0 45 24" fill="none"><path d="M45 12H2M2 12L12 2M2 12L12 22" stroke="#222222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="events-track-container" aria-live="polite">
+                            <div class="events-track" id="events-track"></div>
+                        </div>
+                        <button class="arrow arrow--square" id="next-event" type="button" aria-label="Следующие события">
+                            <svg width="45" height="24" viewBox="0 0 45 24" fill="none"><path d="M0 12H43M43 12L33 2M43 12L33 22" stroke="#222222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                    <a href="registration.html" class="btn btn--primary signup-btn">ЗАПИСАТЬСЯ</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ САЙТА -->
+    <footer class="footer footer--desants">
+        <div class="footer__inner">
+            <p>Контакты: VK, Telegram: IMAKE | Изобретать — это просто</p>
+            <p>© 2026 IMAKE</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

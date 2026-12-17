@@ -7,12 +7,12 @@ https://www.figma.com/design/FfHC0oFWdSQbTVYSv8VqXU/%D0%A4%D0%B0%D1%80%D0%B0%D0%
 
 Страницы сайта
 
-Страница	 HTML-файл	 Технология
-Главная	 "index.html"	 HTML, CSS Flexbox
-Десанты	 "desants.html"	 HTML, CSS Grid
-Регистрация	 "registration.html"	 HTML, CSS, Bootstrap 5
-Успешная регистрация	 "success.html"	 HTML, CSS
-Ошибка регистрации	 "error.html"	 HTML, CSS
+Страница| HTML-файл| Используемая технология
+Главная| "index.html"| HTML, CSS Flexbox
+Десанты| "desants.html"| HTML, CSS Grid
+Регистрация| "registration.html"| HTML, Bootstrap 5
+Успешная регистрация| "success.html"| HTML, CSS
+Ошибка регистрации| "error.html"| HTML, CSS
 
 
 Интерактивность
